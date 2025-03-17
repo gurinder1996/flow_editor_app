@@ -1,0 +1,210 @@
+# Types
+
+Source URL: https://reactflow.dev/api-reference/types
+================================================================================
+
+# Types
+
+## [BackgroundVariant](/api-reference/types/background-variant)
+
+The three variants are exported as an enum for convenience. You can either import the enum and use it like BackgroundVariant.Lines or you can use the raw string value directly.
+
+[Read more ](/api-reference/types/background-variant)
+
+## [Connection](/api-reference/types/connection)
+
+The Connection type is the basic minimal description of an Edge between two nodes. The addEdge util can be used to upgrade a Connection to an Edge.
+
+[Read more ](/api-reference/types/connection)
+
+## [ConnectionLineComponentProps](/api-reference/types/connection-line-component-props)
+
+If you want to render a custom component for connection lines, you can set the connectionLineComponent prop on the ReactFlow component. The ConnectionLineComponentProps are passed to your custom component.
+
+[Read more ](/api-reference/types/connection-line-component-props)
+
+## [ConnectionLineType](/api-reference/types/connection-line-type)
+
+If you set the connectionLineType prop on your ReactFlow component, it will dictate the style of connection line rendered when creating new edges.
+
+[Read more ](/api-reference/types/connection-line-type)
+
+## [ConnectionState](/api-reference/types/connection-state)
+
+Data about an ongoing connection.
+
+[Read more ](/api-reference/types/connection-state)
+
+## [CoordinateExtent](/api-reference/types/coordinate-extent)
+
+A coordinate extent represents two points in a coordinate system: one in the top left corner and one in the bottom right corner. It is used to represent the bounds of nodes in the flow or the bounds of the viewport.
+
+[Read more ](/api-reference/types/coordinate-extent)
+
+## [DefaultEdgeOptions](/api-reference/types/default-edge-options)
+
+Many properties on an Edge are optional. When a new edge is created, the properties that are not provided will be filled in with the default values passed to the defaultEdgeOptions prop of the ReactFlow component.
+
+[Read more ](/api-reference/types/default-edge-options)
+
+## [DeleteElements](/api-reference/types/delete-elements)
+
+DeleteElements deletes nodes and edges from the flow and return the delted edges and nodes asynchronously.
+
+[Read more ](/api-reference/types/delete-elements)
+
+## [Edge](/api-reference/types/edge)
+
+Where a Connection is the minimal description of an edge between two nodes, an `Edge` is the complete description with everything React Flow needs to know in order to render it.
+
+[Read more ](/api-reference/types/edge)
+
+## [EdgeChange](/api-reference/types/edge-change)
+
+The onEdgesChange callback takes an array of EdgeChange objects that you should use to update your flow's state. The EdgeChange type is a union of four different object types that represent that various ways an edge can change in a flow.
+
+[Read more ](/api-reference/types/edge-change)
+
+## [EdgeMarker](/api-reference/types/edge-marker)
+
+Edges can optionally have markers at the start and end of an edge. The EdgeMarker type is used to configure those markers! Check the docs for MarkerType for details on what types of edge marker are available.
+
+[Read more ](/api-reference/types/edge-marker)
+
+## [EdgeProps](/api-reference/types/edge-props)
+
+When you implement a custom edge it is wrapped in a component that enables some basic functionality. Your custom edge component receives the following props:
+
+[Read more ](/api-reference/types/edge-props)
+
+## [FitViewOptions](/api-reference/types/fit-view-options)
+
+When calling fitView these options can be used to customize the behaviour. For example, the duration option can be used to transform the viewport smoothly over a given amount of time.
+
+[Read more ](/api-reference/types/fit-view-options)
+
+## [Handle](/api-reference/types/handle)
+
+Handle attributes like id, position, and type.
+
+[Read more ](/api-reference/types/handle)
+
+## [HandleConnection](/api-reference/types/handle-connection)
+
+The HandleConnection type is a Connection that includes the edgeId.
+
+[Read more ](/api-reference/types/handle-connection)
+
+## [InternalNode](/api-reference/types/internal-node)
+
+The InternalNode is an extension of the base Node type with additional properties React Flow uses internally for rendering.
+
+[Read more ](/api-reference/types/internal-node)
+
+## [MarkerType](/api-reference/types/marker-type)
+
+Edges may optionally have a marker on either end. The MarkerType type enumerates the options available to you when configuring a given marker.
+
+[Read more ](/api-reference/types/marker-type)
+
+## [MiniMapNodeProps](/api-reference/types/mini-map-node-props)
+
+[Read more ](/api-reference/types/mini-map-node-props)
+
+## [Node](/api-reference/types/node)
+
+The Node type represents everything React Flow needs to know about a given node. Many of these properties can be manipulated both by React Flow or by you, but some such as width and height should be considered read-only.
+
+[Read more ](/api-reference/types/node)
+
+## [NodeChange](/api-reference/types/node-change)
+
+The onNodesChange callback takes an array of NodeChange objects that you should use to update your flow's state. The NodeChange type is a union of six different object types that represent that various ways an node can change in a flow.
+
+[Read more ](/api-reference/types/node-change)
+
+## [NodeConnection](/api-reference/types/node-connection)
+
+The NodeConnection type is a Connection that includes the edgeId.
+
+[Read more ](/api-reference/types/node-connection)
+
+## [NodeHandle](/api-reference/types/node-handle)
+
+Edges may optionally have a marker on either end. The MarkerType type enumerates the options available to you when configuring a given marker.
+
+[Read more ](/api-reference/types/node-handle)
+
+## [NodeOrigin](/api-reference/types/node-origin)
+
+The origin of a Node determines how it is placed relative to its own coordinates.
+
+[Read more ](/api-reference/types/node-origin)
+
+## [NodeProps](/api-reference/types/node-props)
+
+When you implement a custom node it is wrapped in a component that enables basic functionality like selection and dragging. Your custom node receives the following props:
+
+[Read more ](/api-reference/types/node-props)
+
+## [OnEdgesChange](/api-reference/types/on-edges-change)
+
+[Read more ](/api-reference/types/on-edges-change)
+
+## [OnNodesChange](/api-reference/types/on-nodes-change)
+
+[Read more ](/api-reference/types/on-nodes-change)
+
+## [PanOnScrollMode](/api-reference/types/pan-on-scroll-mode)
+
+This enum is used to set the different modes of panning the viewport when the user scrolls.
+
+[Read more ](/api-reference/types/pan-on-scroll-mode)
+
+## [PanelPosition](/api-reference/types/panel-position)
+
+This type is mostly used to help position things on top of the flow viewport. For example both the MiniMap and Controls components take a position prop of this type.
+
+[Read more ](/api-reference/types/panel-position)
+
+## [Position](/api-reference/types/position)
+
+While PanelPosition can be used to place a component in the corners of a container, the Position enum is less precise and used primarily in relation to edges and handles.
+
+[Read more ](/api-reference/types/position)
+
+## [ProOptions](/api-reference/types/pro-options)
+
+By default, we render a small attribution in the corner of your flows that links back to the project. Anyone is free to remove this attribution whether they're a Pro subscriber or not but we ask that you take a quick look at our removing attribution guide before doing so.
+
+[Read more ](/api-reference/types/pro-options)
+
+## [ReactFlowInstance](/api-reference/types/react-flow-instance)
+
+The ReactFlowInstance provides a collection of methods to query and manipulate the internal state of your flow. You can get an instance by using the useReactFlow hook or attaching a listener to the onInit event.
+
+[Read more ](/api-reference/types/react-flow-instance)
+
+## [ReactFlowJsonObject](/api-reference/types/react-flow-json-object)
+
+A JSON-compatible representation of your flow. You can use this to save the flow to a database for example and load it back in later.
+
+[Read more ](/api-reference/types/react-flow-json-object)
+
+## [ResizeParams](/api-reference/types/resize-params)
+
+The ResizeParams type is used to type the various events that are emitted by the NodeResizer component. You'll sometimes see this type extended with an additional direction field too.
+
+[Read more ](/api-reference/types/resize-params)
+
+## [Viewport](/api-reference/types/viewport)
+
+Internally, React Flow maintains a coordinate system that is independent of the rest of the page. The Viewport type tells you where in that system your flow is currently being display at and how zoomed in or out it is.
+
+[Read more ](/api-reference/types/viewport)
+
+## [XYPosition](/api-reference/types/xy-position)
+
+All positions are stored in an object with x and y coordinates.
+
+[Read more ](/api-reference/types/xy-position)

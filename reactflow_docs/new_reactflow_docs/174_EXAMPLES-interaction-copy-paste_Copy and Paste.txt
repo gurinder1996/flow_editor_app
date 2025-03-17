@@ -1,0 +1,17 @@
+# Copy and Paste
+
+Source URL: https://reactflow.dev/examples/interaction/copy-paste
+================================================================================
+
+# Copy and Paste
+
+This example demonstrates how to copy and paste nodes and edges within a React Flow graph. Try using Shift + click + drag to select multiple nodes to copy.
+
+**This is a Pro example.** Get [all pro examples](/pro/examples), templates, 1:1 support from the xyflow team and prioritized Github issues with a React Flow Pro subscription.
+
+[See Pricing Plans](/pro)[Sign In](https://pro.reactflow.dev/examples/react/copy-paste)
+
+### About this Pro Example
+
+  * Dependencies: [reactflow ](https://www.npmjs.com/package/reactflow)
+

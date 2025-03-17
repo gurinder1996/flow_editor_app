@@ -1,0 +1,60 @@
+# getConnectedEdges()
+
+Source URL: https://reactflow.dev/api-reference/utils/get-connected-edges
+================================================================================
+
+# getConnectedEdges()
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/system/src/utils/graph.ts/#L224)
+
+This utility filters an array of edges, keeping only those where either the source or target node is present in the given array of nodes.
+    
+    
+    import { getConnectedEdges } from '@xyflow/react';
+     
+    const nodes = [
+      { id: 'a', position: { x: 0, y: 0 } },
+      { id: 'b', position: { x: 100, y: 0 } },
+    ];
+    const edges = [
+      { id: 'a->c', source: 'a', target: 'c' },
+      { id: 'c->d', source: 'c', target: 'd' },
+    ];
+     
+    const connectedEdges = getConnectedEdges(nodes, edges);
+    // => [{ id: 'a->c', source: 'a', target: 'c' }]
+
+## Signature
+
+Name| Type  
+---|---  
+  
+#Params
+
+| 
+
+``  
+  
+#`nodes`
+
+| 
+
+`[Node](/api-reference/types/node)[]`  
+  
+#`edges`
+
+| 
+
+`[Edge](/api-reference/types/edge)[]`  
+  
+#Returns
+
+| 
+
+``  
+  
+#
+
+| 
+
+`[Edge](/api-reference/types/edge)[]`

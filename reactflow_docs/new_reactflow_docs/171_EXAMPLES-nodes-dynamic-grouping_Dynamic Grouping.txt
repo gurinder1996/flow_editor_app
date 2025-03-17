@@ -1,0 +1,17 @@
+# Dynamic Grouping
+
+Source URL: https://reactflow.dev/examples/nodes/dynamic-grouping
+================================================================================
+
+# Dynamic Grouping
+
+This example shows how to group nodes dynamically. You can drag a node from the sidebar or the pane to a group or select multiple nodes and use the “Group Nodes” button to group them.
+
+**This is a Pro example.** Get [all pro examples](/pro/examples), templates, 1:1 support from the xyflow team and prioritized Github issues with a React Flow Pro subscription.
+
+[See Pricing Plans](/pro)[Sign In](https://pro.reactflow.dev/examples/react/dynamic-grouping)
+
+### About this Pro Example
+
+  * Dependencies: [reactflow ](https://www.npmjs.com/package/reactflow), [@reactflow/node-resizer ](https://www.npmjs.com/package/@reactflow/node-resizer)
+

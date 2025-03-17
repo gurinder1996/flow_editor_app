@@ -1,0 +1,255 @@
+# InternalNode
+
+Source URL: https://reactflow.dev/api-reference/types/internal-node
+================================================================================
+
+# InternalNode
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/99985b52026cf4ac65a1033178cf8c2bea4e14fa/packages/system/src/types/nodes.ts#L68)
+
+The `InternalNode` type is identical to the base [`Node`](/api-references/types/node) type but is extended with some additional properties used internally by React Flow. Some functions and callbacks that return nodes may return an `InternalNode`.
+    
+    
+    export type InternalNodeBase<NodeType extends NodeBase = NodeBase> =
+      NodeType & {
+        measured: {
+          width?: number;
+          height?: number;
+        };
+        internals: {
+          positionAbsolute: XYPosition;
+          z: number;
+          userNode: NodeType;
+          handleBounds?: NodeHandleBounds;
+          bounds?: NodeBounds;
+        };
+      };
+
+## Fields
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`position`
+
+| 
+
+`[XYPosition](/api-reference/types/xy-position)`  
+  
+#`data`
+
+| 
+
+`T`  
+  
+#`type?`
+
+| 
+
+`U`  
+  
+#`sourcePosition?`
+
+| 
+
+`[Position](/api-reference/types/position)`  
+  
+#`targetPosition?`
+
+| 
+
+`[Position](/api-reference/types/position)`  
+  
+#`hidden?`
+
+| 
+
+`boolean`
+
+Whether or not the node should be visible on the canvas.  
+  
+#`selected?`
+
+| 
+
+`boolean`  
+  
+#`dragging?`
+
+| 
+
+`boolean`
+
+Whether or not the node is currently being dragged.  
+  
+#`draggable?`
+
+| 
+
+`boolean`
+
+Whether or not the node is able to be dragged.  
+  
+#`selectable?`
+
+| 
+
+`boolean`  
+  
+#`connectable?`
+
+| 
+
+`boolean`  
+  
+#`resizing?`
+
+| 
+
+`boolean`  
+  
+#`deletable?`
+
+| 
+
+`boolean`  
+  
+#`dragHandle?`
+
+| 
+
+`string`  
+  
+#`width?`
+
+| 
+
+`number | null`  
+  
+#`height?`
+
+| 
+
+`number | null`  
+  
+#`parentNode?`
+
+| 
+
+`string`  
+  
+#`parentId?`
+
+| 
+
+`string`  
+  
+#`zIndex?`
+
+| 
+
+`number`  
+  
+#`extent?`
+
+| 
+
+`"parent" | [CoordinateExtent](/api-reference/types/coordinate-extent)`  
+  
+#`expandParent?`
+
+| 
+
+`boolean`
+
+When true, the parent node will automatically expand if this node is dragged to the edge of the parent node's bounds.  
+  
+#`positionAbsolute?`
+
+| 
+
+`[XYPosition](/api-reference/types/xy-position)`  
+  
+#`ariaLabel?`
+
+| 
+
+`string`  
+  
+#`focusable?`
+
+| 
+
+`boolean`  
+  
+#`style?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`className?`
+
+| 
+
+`string`  
+  
+#`handles?`
+
+| 
+
+`[NodeHandle](/api-reference/types/node-handle)[]`  
+  
+#`origin?`
+
+| 
+
+`[NodeOrigin](/api-reference/types/node-origin)`  
+  
+#`measured?`
+
+| 
+
+`{ width?: number, height?: number }`  
+  
+#`internals`
+
+| 
+
+`object`  
+  
+#`internals.positionAbsolute`
+
+| 
+
+`[XYPosition](/api-reference/types/xy-position)`  
+  
+#`internals.z`
+
+| 
+
+`number`  
+  
+#`internals.userNode`
+
+| 
+
+`NodeType`  
+  
+#`internals.handleBounds?`
+
+| 
+
+`NodeHandleBounds`  
+  
+#`internals.bounds?`
+
+| 
+
+`NodeBounds`

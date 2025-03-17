@@ -1,0 +1,552 @@
+# Examples
+
+Source URL: https://reactflow.dev/examples
+================================================================================
+
+# Examples
+
+Browse our examples for practical copy-paste solutions to common use cases with React Flow. Here you can find our MIT Licensed examples, which you are free to use in your projects without restrictions, as well as our Pro examples that come with our React Flow Pro subscription plans.
+
+[![Feature Overview Example Preview](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fmisc%2Foverview%2Fpreview.jpg&w=2048&q=75)
+
+## Feature Overview
+
+This is an overview example React Flow's basic features. You can see built-in node and edge types, sub flows as well as NodeToolbar and NodeResizer components.
+
+See example ](/examples/overview)
+
+## Nodes
+
+[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fcustom-node%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Custom Nodes
+
+Display any content inside of a node
+
+See example ](/examples/nodes/custom-node)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fupdate-node%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Updating Nodes
+
+Update the data field of a specific node
+
+See example ](/examples/nodes/update-node)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fstress%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Stress Test
+
+Render hundreds of nodes and edges at once
+
+See example ](/examples/nodes/stress)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fhidden%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Hidden
+
+Hide a node or edge for expandable/collapsible diagrams
+
+See example ](/examples/nodes/hidden)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fdrag-handle%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Drag Handle
+
+Restrict dragging to a specific part of node
+
+See example ](/examples/nodes/drag-handle)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Feasy-connect%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Easy Connect
+
+Make the whole node into a handle
+
+See example ](/examples/nodes/easy-connect)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fadd-node-on-edge-drop%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Add Node On Edge Drop
+
+A new node appears wherever you drop the connection line
+
+See example ](/examples/nodes/add-node-on-edge-drop)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fproximity-connect%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Proximity Connect
+
+Automatically create edges when nodes get close to each other
+
+See example ](/examples/nodes/proximity-connect)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fnode-resizer%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Node Resizer
+
+Change the size of a node with a bounding box or draggable icon
+
+See example ](/examples/nodes/node-resizer)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fnode-toolbar%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Node Toolbar
+
+A toolbar with buttons appears next to the selected node
+
+See example ](/examples/nodes/node-toolbar)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Frotatable-node%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Rotatable Node
+
+A custom node that can be rotated using CSS transforms
+
+See example ](/examples/nodes/rotatable-node)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fdynamic-grouping%2Fthumbnail.jpg&w=3840&q=75)
+
+NODES
+
+Dynamic GroupingPro
+
+Group nodes together by dragging them into the same container
+
+See example ](/examples/nodes/dynamic-grouping)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fintersections%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Intersections
+
+Detect when a node overlaps with another node
+
+See example ](/examples/nodes/intersections)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fshapes%2Fthumbnail.jpg&w=3840&q=75)
+
+NODES
+
+ShapesPro
+
+Custom node that can render different shapes like a circle, diamond or hexagon that are commonly used in flow charts
+
+See example ](/examples/nodes/shapes)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fconnection-limit%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Connection Limit
+
+Use the `isConnectable` prop to limit the number of connections a handle can have
+
+See example ](/examples/nodes/connection-limit)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fnodes%2Fdelete-middle-node%2Fpreview.jpg&w=3840&q=75)
+
+NODES
+
+Delete Middle Node
+
+Remove a node without breaking the flow
+
+See example ](/examples/nodes/delete-middle-node)
+
+## Edges
+
+[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fcustom-edges%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Custom Edges
+
+Create edges with special routing or controls along the edge
+
+See example ](/examples/edges/custom-edges)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fanimating-edges-svg%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Animating Edges
+
+Create edge animations that go beyond the built-in animated edge.
+
+See example ](/examples/edges/animating-edges)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fedge-types%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Edge Types
+
+Make edges straight, stepped, smooth-stepped, or bezier curved
+
+See example ](/examples/edges/edge-types)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Feditable-edge%2Fthumbnail.jpg&w=3840&q=75)
+
+EDGES
+
+Editable EdgePro
+
+Implement a custom edge with draggable control points to change the path of an edge
+
+See example ](/examples/edges/editable-edge)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Freconnect-edge%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Reconnect Edge
+
+Click-drag to move an existing edge from one handle to another
+
+See example ](/examples/edges/reconnect-edge)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fcustom-connectionline%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Connection Line
+
+Change the appearance and behavior of the connection line
+
+See example ](/examples/edges/custom-connectionline)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fmulti-connection-line%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Multi Connection Line
+
+Draw multiple connection lines at once from any selected nodes.
+
+See example ](/examples/edges/multi-connection-line)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fmarkers%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Edge Markers
+
+Make your edges into arrows, add custom icons, or SVGs
+
+See example ](/examples/edges/markers)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fdelete-edge-on-drop%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Delete Edge on Drop
+
+Delete an edge when it doesn't find a handle
+
+See example ](/examples/edges/delete-edge-on-drop)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Ffloating-edges%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Floating Edges
+
+Instead of having the handle at a fixed point, let it move with the connected edge
+
+See example ](/examples/edges/floating-edges)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fsimple-floating-edges%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Simple Floating Edges
+
+Edges connect to the closest available handle
+
+See example ](/examples/edges/simple-floating-edges)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fedge-intersection%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Edge Intersection
+
+Detect edge intersections with nodes while dragging.
+
+See example ](/examples/edges/edge-intersection)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Fedge-label-renderer%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Edge Label Renderer
+
+Render edge labels as divs on top of edges
+
+See example ](/examples/edges/edge-label-renderer)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fedges%2Ftemporary-edges%2Fpreview.jpg&w=3840&q=75)
+
+EDGES
+
+Temporary Edges
+
+Push what React Flow edges are capable of by rendering invisible ghost nodes.
+
+See example ](/examples/edges/temporary-edges)
+
+## Layout
+
+[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Flayout%2Fsub-flows%2Fpreview.jpg&w=3840&q=75)
+
+LAYOUT
+
+Sub Flow
+
+Render nested graphs and group nodes, and configure the behavior of child nodes
+
+See example ](/examples/layout/sub-flows)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Flayout%2Fhorizontal%2Fpreview.jpg&w=3840&q=75)
+
+LAYOUT
+
+Horizontal Flow
+
+A diagram that flows from left to right
+
+See example ](/examples/layout/horizontal)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Flayout%2Fdagre%2Fpreview.jpg&w=3840&q=75)
+
+LAYOUT
+
+Dagre Tree
+
+Integrate dagre js with React Flow to create simple tree layouts
+
+See example ](/examples/layout/dagre)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Flayout%2Fentitree-flex%2Fpreview.jpg&w=3840&q=75)
+
+LAYOUT
+
+Entitree Flex Tree
+
+Create tree layouts that have sibling nodes and support nodes with different dimensions for family tree type layouts
+
+See example ](/examples/layout/entitree-flex)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Flayout%2Felkjs%2Fpreview.jpg&w=3840&q=75)
+
+LAYOUT
+
+Elkjs Tree
+
+For a more powerful alternative to dagre, you can also use elkjs to layout your graphs
+
+See example ](/examples/layout/elkjs)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Flayout%2Felkjs-multiple-handles%2Fpreview.jpg&w=3840&q=75)
+
+LAYOUT
+
+Elkjs Multiple Handles
+
+Use multiple handles with the elkjs layouting engine to reduce edge crossings
+
+See example ](/examples/layout/elkjs-multiple-handles)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fauto-layout%2Fthumbnail.jpg&w=3840&q=75)
+
+LAYOUT
+
+Auto LayoutPro
+
+Automatically arrange nodes after adding items from a sidebar.
+
+See example ](/examples/layout/auto-layout)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fforce-layout%2Fthumbnail.jpg&w=3840&q=75)
+
+LAYOUT
+
+Force LayoutPro
+
+Newly added nodes never overlap with existing nodes using d3-force
+
+See example ](/examples/layout/force-layout)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fdynamic-layouting%2Fthumbnail.jpg&w=3840&q=75)
+
+LAYOUT
+
+Dynamic LayoutingPro
+
+Add and auto-layout new nodes in a vertical tree flow
+
+See example ](/examples/layout/dynamic-layouting)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fexpand-collapse%2Fthumbnail.jpg&w=3840&q=75)
+
+LAYOUT
+
+Expand and CollapsePro
+
+Click on parent nodes to toggle the visibility of their children
+
+See example ](/examples/layout/expand-collapse)
+
+## Interaction
+
+[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Finteraction-props%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Interaction Props
+
+The most popular props used for interactivity of a diagram
+
+See example ](/examples/interaction/interaction-props)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fdrag-and-drop%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Drag and Drop
+
+Drag and drop outside of the React Flow pane with native HTML Drag and Drop API or react-draggable.
+
+See example ](/examples/interaction/drag-and-drop)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fcomputing-flows%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Computing Flows
+
+This examples demonstrates how to use the helpers to handle data flow
+
+See example ](/examples/interaction/computing-flows)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fvalidation%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Validation
+
+Check if a new connection is valid and should be added
+
+See example ](/examples/interaction/validation)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fconnection-events%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Connection Events
+
+React Flow emits different events during the connection process. Use this example to get an overview of those events and what order they are called in.
+
+See example ](/examples/interaction/connection-events)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fprevent-cycles%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Preventing Cycles
+
+Check if a new connection would cause a cycle in the graph
+
+See example ](/examples/interaction/prevent-cycles)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fundo-redo%2Fthumbnail.jpg&w=3840&q=75)
+
+INTERACTION
+
+Undo and RedoPro
+
+Implement an undo and redo functionality for moving, adding, and deleting nodes and edges
+
+See example ](/examples/interaction/undo-redo)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fcopy-paste%2Fthumbnail.jpg&w=3840&q=75)
+
+INTERACTION
+
+Copy and PastePro
+
+Select nodes and edges to cut, copy, and paste
+
+See example ](/examples/interaction/copy-paste)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fhelper-lines%2Fthumbnail.jpg&w=3840&q=75)
+
+INTERACTION
+
+Helper LinesPro
+
+Display lines that help to visually align nodes, and enable nodes to be snapped into place when dropped
+
+See example ](/examples/interaction/helper-lines)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Ftouch-device%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Touch Device
+
+Tap two handles to connect them, and make handles bigger for smaller devices
+
+See example ](/examples/interaction/touch-device)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fsave-and-restore%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Save and Restore
+
+Save the state of the diagram, and reload it after refreshing the page
+
+See example ](/examples/interaction/save-and-restore)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fzoom-transitions%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Zoom Transitions
+
+Change the animation speed when the viewport is zoomed or moved
+
+See example ](/examples/interaction/zoom-transitions)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fcollaborative%2Fthumbnail.jpg&w=3840&q=75)
+
+INTERACTION
+
+CollaborativePro
+
+Build a collaborative graph for multiple users with React Flow and yjs
+
+See example ](/examples/interaction/collaborative)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fcontextual-zoom%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Contextual Zoom
+
+Only display the content of a node when you are zoomed in close enough
+
+See example ](/examples/interaction/contextual-zoom)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Finteraction%2Fcontext-menu%2Fpreview.jpg&w=3840&q=75)
+
+INTERACTION
+
+Context Menu
+
+Right-click a node to display custom actions
+
+See example ](/examples/interaction/context-menu)
+
+## Styling
+
+[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fstyling%2Fstyled-components%2Fpreview.jpg&w=3840&q=75)
+
+STYLING
+
+Styled Components
+
+Change the color of the background and nodes with the Styled Components library
+
+See example ](/examples/styling/styled-components)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fstyling%2Ftailwind%2Fpreview.jpg&w=3840&q=75)
+
+STYLING
+
+Tailwind
+
+Use Tailwind CDN to easily make nice looking flows
+
+See example ](/examples/styling/tailwind)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fstyling%2Fturbo-flow%2Fpreview.jpg&w=3840&q=75)
+
+STYLING
+
+Turbo Flow
+
+Nodes with glowing animated gradient borders, inspired by the turbo.build website
+
+See example ](/examples/styling/turbo-flow)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fstyling%2Fbase-style%2Fpreview.jpg&w=3840&q=75)
+
+STYLING
+
+Base Style
+
+Show the bare-bones base style that is built into React Flow, but is not used by default
+
+See example ](/examples/styling/base-style)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fstyling%2Fdark-mode%2Fpreview.jpg&w=3840&q=75)
+
+STYLING
+
+Dark Mode
+
+React Flow comes with a color mode prop that allows you to switch between dark, light and system mode.
+
+See example ](/examples/styling/dark-mode)
+
+## Misc
+
+[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fpro-examples.reactflow.dev%2Fstatic-server-side-generation%2Fthumbnail.jpg&w=3840&q=75)
+
+MISC
+
+Static Server Side GenerationPro
+
+A full-stack app that demonstrates how to use React Flow to statically generate a flow on the server.
+
+See example ](/examples/misc/static-server-side-generation)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fmisc%2Fdownload-image%2Fpreview.jpg&w=3840&q=75)
+
+MISC
+
+Download Image
+
+Save a flow as a png with the html-to-image library
+
+See example ](/examples/misc/download-image)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fmisc%2Fprovider%2Fpreview.jpg&w=3840&q=75)
+
+MISC
+
+ReactFlowProvider
+
+For working with multiple flows on a page, so that each has a separate store instance
+
+See example ](/examples/misc/provider)[![\[object Object\] screenshot](/_next/image?url=https%3A%2F%2Fexample-apps.xyflow.com%2Freact%2Fexamples%2Fmisc%2Fuse-react-flow-hook%2Fpreview.jpg&w=3840&q=75)
+
+MISC
+
+useReactFlow
+
+A hook with useful helpers for your nodes, edges, and the viewport
+
+See example ](/examples/misc/use-react-flow-hook)

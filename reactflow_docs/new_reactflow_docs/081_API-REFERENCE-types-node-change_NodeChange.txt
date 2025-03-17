@@ -1,0 +1,171 @@
+# NodeChange
+
+Source URL: https://reactflow.dev/api-reference/types/node-change
+================================================================================
+
+# NodeChange
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/487b13c9ad8903789f56c6fcfd8222f9cb74b812/packages/system/src/types/changes.ts/#L47)
+
+The [`onNodesChange`](/api-reference/react-flow#on-nodes-change) callback takes an array of `NodeChange` objects that you should use to update your flow’s state. The `NodeChange` type is a union of six different object types that represent that various ways an node can change in a flow.
+    
+    
+    export type NodeChange =
+      | NodeDimensionChange
+      | NodePositionChange
+      | NodeSelectionChange
+      | NodeRemoveChange
+      | NodeAddChange
+      | NodeReplaceChange;
+
+## Variant types
+
+### NodeDimensionChange
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`type`
+
+| 
+
+`"dimensions"`  
+  
+#`dimensions?`
+
+| 
+
+`Dimensions`  
+  
+#`updateStyle?`
+
+| 
+
+`boolean`  
+  
+#`resizing?`
+
+| 
+
+`boolean`  
+  
+### NodePositionChange
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`type`
+
+| 
+
+`"position"`  
+  
+#`position?`
+
+| 
+
+`[XYPosition](/api-reference/types/xy-position)`  
+  
+#`positionAbsolute?`
+
+| 
+
+`[XYPosition](/api-reference/types/xy-position)`  
+  
+#`dragging?`
+
+| 
+
+`boolean`  
+  
+### NodeSelectionChange
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`type`
+
+| 
+
+`"select"`  
+  
+#`selected`
+
+| 
+
+`boolean`  
+  
+### NodeRemoveChange
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`type`
+
+| 
+
+`"remove"`  
+  
+### NodeAddChange
+
+Name| Type  
+---|---  
+  
+#`item`
+
+| 
+
+`[Node](/api-reference/types/node)<T>`  
+  
+#`type`
+
+| 
+
+`"add"`  
+  
+### NodeReplaceChange
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`item`
+
+| 
+
+`[Node](/api-reference/types/node)<NodeType>`  
+  
+#`type`
+
+| 
+
+`"replace"`

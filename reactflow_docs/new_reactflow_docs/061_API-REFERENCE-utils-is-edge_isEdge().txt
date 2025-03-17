@@ -1,0 +1,54 @@
+# isEdge()
+
+Source URL: https://reactflow.dev/api-reference/utils/is-edge
+================================================================================
+
+# isEdge()
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/system/src/utils/graph.ts/#L39-L40)
+
+Test whether an object is useable as an [`Edge`](/api-reference/types/edge). In TypeScript this is a type guard that will narrow the type of whatever you pass in to [`Edge`](/api-reference/types/edge) if it returns `true`.
+    
+    
+    import { isEdge } from '@xyflow/react';
+     
+    const edge = {
+      id: 'edge-a',
+      source: 'a',
+      target: 'b',
+    };
+     
+    if (isEdge(edge)) {
+      // ..
+    }
+
+## Signature
+
+Name| Type  
+---|---  
+  
+#Params
+
+| 
+
+``  
+  
+#`item`
+
+| 
+
+`any`  
+  
+#Returns
+
+| 
+
+``  
+  
+#
+
+| 
+
+`boolean`
+
+Tests if whatever you passed in can be used as an edge. If you're using TypeScript, this function actions as a type guard and will narrow the type of whatever you pass in to an Edge if it returns true.

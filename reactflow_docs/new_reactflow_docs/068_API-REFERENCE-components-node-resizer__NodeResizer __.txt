@@ -1,0 +1,213 @@
+# <NodeResizer />
+
+Source URL: https://reactflow.dev/api-reference/components/node-resizer
+================================================================================
+
+# <NodeResizer />
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/additional-components/NodeResizer/NodeResizer.tsx)
+
+The `<NodeResizer />` component can be used to add a resize functionality to your nodes. It renders draggable controls around the node to resize in all directions.
+    
+    
+    import { memo } from 'react';
+    import { Handle, Position, NodeResizer } from '@xyflow/react';
+     
+    const ResizableNode = ({ data }) => {
+      return (
+        <>
+          <NodeResizer minWidth={100} minHeight={30} />
+          <Handle type="target" position={Position.Left} />
+          <div style={{ padding: 10 }}>{data.label}</div>
+          <Handle type="source" position={Position.Right} />
+        </>
+      );
+    };
+     
+    export default memo(ResizableNode);
+
+## Props
+
+For TypeScript users, the props type for the `<NodeResizer />` component is exported as `NodeResizerProps`.
+
+Name| Type  
+---|---  
+  
+#`nodeId?`
+
+| 
+
+`string`  
+  
+#`color?`
+
+| 
+
+`string`  
+  
+#`handleClassName?`
+
+| 
+
+`string`  
+  
+#`handleStyle?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`lineClassName?`
+
+| 
+
+`string`  
+  
+#`lineStyle?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`isVisible?`
+
+| 
+
+`boolean`  
+  
+#`minWidth?`
+
+| 
+
+`number`  
+  
+#`minHeight?`
+
+| 
+
+`number`  
+  
+#`maxWidth?`
+
+| 
+
+`number`  
+  
+#`maxHeight?`
+
+| 
+
+`number`  
+  
+#`keepAspectRatio?`
+
+| 
+
+`boolean`  
+  
+#`shouldResize?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params) & { direction: number[]; }) => boolean`  
+  
+#`onResizeStart?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params)) => void`  
+  
+#`onResize?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params) & { direction: number[]; }) => void`  
+  
+#`onResizeEnd?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params)) => void`  
+  
+## Examples
+
+Head over to the [example page](/examples/nodes/node-resizer) to see how this is done.
+
+Open in StackblitzOpen in Codesandbox
+
+App.jsxCustomResizerNode.jsxResizableNode.jsxResizableNodeSelected.jsxindex.cssxy-theme.css
+    
+    
+    import {
+      ReactFlow,
+      MiniMap,
+      Background,
+      BackgroundVariant,
+      Controls,
+    } from '@xyflow/react';
+     
+    import ResizableNode from './ResizableNode';
+    import ResizableNodeSelected from './ResizableNodeSelected';
+    import CustomResizerNode from './CustomResizerNode';
+     
+    import '@xyflow/react/dist/style.css';
+     
+     
+    const nodeTypes = {
+      ResizableNode,
+      ResizableNodeSelected,
+      CustomResizerNode,
+    };
+     
+    const initialNodes = [
+      {
+        id: '1',
+        type: 'ResizableNode',
+        data: { label: 'NodeResizer' },
+        position: { x: 0, y: 50 },
+      },
+      {
+        id: '2',
+        type: 'ResizableNodeSelected',
+        data: { label: 'NodeResizer when selected' },
+        position: { x: 100, y: 300 },
+      },
+      {
+        id: '3',
+        type: 'CustomResizerNode',
+        data: { label: 'Custom Resize Icon' },
+        position: { x: 150, y: 150 },
+        style: {
+          height: 100,
+        },
+      },
+    ];
+     
+    const initialEdges = [];
+     
+    export default function NodeToolbarExample() {
+      return (
+        <ReactFlow
+          defaultNodes={initialNodes}
+          defaultEdges={initialEdges}
+          minZoom={0.2}
+          maxZoom={4}
+          fitView
+          nodeTypes={nodeTypes}
+          style={{ backgroundColor: "#F7F9FB" }}
+        >
+          <Background variant={BackgroundVariant.Dots} />
+          <MiniMap />
+          <Controls />
+        </ReactFlow>
+      );
+    }
+
+### Custom Resize Controls
+
+To build custom resize controls, you can use the [NodeResizeControl](/api-reference/components/node-resize-control) component and customize it.
+
+## Notes
+
+  * Take a look at the docs for the [`NodeProps`](/api-reference/types/node-props) type or the guide on [custom nodes](/learn/customization/custom-nodes) to see how to implement your own nodes.
+

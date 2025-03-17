@@ -1,0 +1,59 @@
+# Zoom Select
+
+Source URL: https://reactflow.dev/components/controls/zoom-select
+================================================================================
+
+# Zoom Select
+
+A zoom control that lets you zoom in and out seamlessly using a select dropdown.
+
+Dependencies:
+
+[@xyflow/react](https://www.npmjs.com/package/@xyflow/react)[shadcn/ui/select](https://ui.shadcn.com/docs/components/select)
+
+## Installation
+
+CLIManual
+
+Make sure to follow the [prerequisites](/components#prerequisites) before installing the component.
+
+npmpnpmyarnbun
+    
+    
+    npx shadcn@latest add https://ui.reactflow.dev/zoom-select
+    
+    
+    pnpm dlx shadcn@latest add https://ui.reactflow.dev/zoom-select
+    
+    
+    yarn dlx shadcn@latest add https://ui.reactflow.dev/zoom-select
+    
+    
+    bun x shadcn@latest add https://ui.reactflow.dev/zoom-select
+
+## Usage
+
+## 1\. Connect the component with your React Flow application.
+    
+    
+    import { Background, ReactFlow } from "@xyflow/react";
+    import { ZoomSelect } from "@/registry/components/zoom-select/";
+     
+    const defaultNodes = [
+      {
+        id: "1",
+        position: { x: 200, y: 200 },
+        data: { label: "Node" },
+      },
+    ];
+     
+    export default function App() {
+      return (
+        <div className="h-full w-full">
+          <ReactFlow defaultNodes={defaultNodes} fitView>
+            <Background />
+            <ZoomSelect position="top-left" />
+          </ReactFlow>
+        </div>
+      );
+    }

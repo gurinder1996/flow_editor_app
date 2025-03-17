@@ -1,0 +1,18 @@
+# Auto Layout
+
+Source URL: https://reactflow.dev/examples/layout/auto-layout
+================================================================================
+
+# Auto Layout
+
+This example shows how you can automatically arrange nodes after adding items from a sidebar. This a common UI pattern for workflow editors and lets you create a flow quickly. The layout is calculated every time the graph changes.
+
+**This is a Pro example.** Get [all pro examples](/pro/examples), templates, 1:1 support from the xyflow team and prioritized Github issues with a React Flow Pro subscription.
+
+[See Pricing Plans](/pro)[Sign In](https://pro.reactflow.dev/examples/react/auto-layout)
+
+### About this Pro Example
+
+  * Once subscribed, you’ll get access to **two different versions** of this example: One using [d3-hierarchy ](https://github.com/d3/d3-hierarchy) and the other one using [dagre.js ](https://github.com/dagrejs/dagre) as a layout engine.
+  * Dependencies: [reactflow ](https://www.npmjs.com/package/reactflow), [d3-hierarchy ](https://www.npmjs.com/package/d3-hierarchy) or [dagre ](https://www.npmjs.com/package/dagre)
+

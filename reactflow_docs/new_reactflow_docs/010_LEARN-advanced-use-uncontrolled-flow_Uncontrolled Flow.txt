@@ -1,0 +1,122 @@
+# Uncontrolled Flow
+
+Source URL: https://reactflow.dev/learn/advanced-use/uncontrolled-flow
+================================================================================
+
+# Uncontrolled Flow
+
+There are two ways to use React Flow - controlled or uncontrolled. Controlled means, that you are in control of the state of the nodes and edges. In an uncontrolled flow the state of the nodes and edges is handled by React Flow internally. In this part we will show you how to work with an uncontrolled flow.
+
+An implementation of an uncontrolled flow is simpler, because you don’t need to pass any handlers:
+
+Open in StackblitzOpen in Codesandbox
+
+App.jsxedges.jsindex.cssindex.htmlindex.jsxnodes.js
+    
+    
+    import { ReactFlow } from '@xyflow/react';
+    import '@xyflow/react/dist/style.css';
+     
+    import { defaultNodes } from './nodes';
+    import { defaultEdges } from './edges';
+     
+    const edgeOptions = {
+      animated: true,
+      style: {
+        stroke: 'white',
+      },
+    };
+     
+    const connectionLineStyle = { stroke: 'white' };
+     
+    export default function Flow() {
+      return (
+        <ReactFlow
+          defaultNodes={defaultNodes}
+          defaultEdges={defaultEdges}
+          defaultEdgeOptions={edgeOptions}
+          fitView
+          style={{
+            backgroundColor: '#D3D2E5',
+          }}
+          connectionLineStyle={connectionLineStyle}
+        />
+      );
+    }
+
+As you can see, we are passing `defaultEdgeOptions` to define that edges are animated. This is helpful, because you can’t use the `onConnect` handler anymore to pass custom options to a newly created edge. Try to connect “Node B” with “Node C” and you see that the new edge is animated.
+
+## Updating Nodes and Edges
+
+Since you don’t have nodes and edges in your local state, you can’t update them directly. To do so, you need to use the [React Flow instance](/api-reference/types/react-flow-instance) that comes with functions for updating the internal state. You can receive the instance via the `onInit` callback or better by using the [`useReactFlow` hook](/api-reference/hooks/use-react-flow). Let’s create a button that adds a new node at a random position. For this, we are wrapping our flow with the [`ReactFlowProvider`](/api-reference/react-flow-provider) and use the [`addNodes` function](/api-reference/types/react-flow-instance#nodes-and-edges).
+
+💡
+
+The `Flow` component in this example is wrapped with the `ReactFlowProvider` to use the `useReactFlow` hook.
+
+Open in StackblitzOpen in Codesandbox
+
+App.jsxedges.jsindex.cssindex.htmlindex.jsxnodes.js
+    
+    
+    import { useCallback } from 'react';
+    import { ReactFlow, ReactFlowProvider, useReactFlow } from '@xyflow/react';
+    import '@xyflow/react/dist/style.css';
+     
+    import { defaultNodes } from './nodes';
+    import { defaultEdges } from './edges';
+     
+    const edgeOptions = {
+      animated: true,
+      style: {
+        stroke: 'white',
+      },
+    };
+     
+    const connectionLineStyle = { stroke: 'white' };
+     
+    let nodeId = 0;
+     
+    function Flow() {
+      const reactFlowInstance = useReactFlow();
+      const onClick = useCallback(() => {
+        const id = `${++nodeId}`;
+        const newNode = {
+          id,
+          position: {
+            x: Math.random() * 500,
+            y: Math.random() * 500,
+          },
+          data: {
+            label: `Node ${id}`,
+          },
+        };
+        reactFlowInstance.addNodes(newNode);
+      }, []);
+     
+      return (
+        <>
+          <ReactFlow
+            defaultNodes={defaultNodes}
+            defaultEdges={defaultEdges}
+            defaultEdgeOptions={edgeOptions}
+            fitView
+            style={{
+              backgroundColor: '#D3D2E5',
+            }}
+            connectionLineStyle={connectionLineStyle}
+          />
+          <button onClick={onClick} className="btn-add">
+            add node
+          </button>
+        </>
+      );
+    }
+     
+    export default function () {
+      return (
+        <ReactFlowProvider>
+          <Flow />
+        </ReactFlowProvider>
+      );
+    }

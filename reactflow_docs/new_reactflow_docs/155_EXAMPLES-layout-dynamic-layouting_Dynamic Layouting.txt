@@ -1,0 +1,17 @@
+# Dynamic Layouting
+
+Source URL: https://reactflow.dev/examples/layout/dynamic-layouting
+================================================================================
+
+# Dynamic Layouting
+
+This example can lead as a starting point for your workflow builder app. It includes different ways to add new nodes, such as placeholders or through buttons on the edges.
+
+**This is a Pro example.** Get [all pro examples](/pro/examples), templates, 1:1 support from the xyflow team and prioritized Github issues with a React Flow Pro subscription.
+
+[See Pricing Plans](/pro)[Sign In](https://pro.reactflow.dev/examples/react/dynamic-layouting)
+
+### About this Pro Example
+
+  * Dependencies: [reactflow ](https://www.npmjs.com/package/reactflow), [d3-hierarchy ](https://www.npmjs.com/package/d3-hierarchy)
+

@@ -1,0 +1,175 @@
+# <NodeResizeControl />
+
+Source URL: https://reactflow.dev/api-reference/components/node-resize-control
+================================================================================
+
+# <NodeResizeControl />
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/additional-components/NodeResizer/NodeResizeControl.tsx)
+
+To create your own resizing UI, you can use the `NodeResizeControl` component where you can pass children (such as icons).
+
+## Props
+
+For TypeScript users, the props type for the `<NodeResizeControl />` component is exported as `ResizeControlProps`.
+
+Name| Type| Default  
+---|---|---  
+  
+#`nodeId`
+
+| 
+
+`string`
+
+|   
+  
+
+#`position?`
+
+| 
+
+`"top" | "bottom" | "left" | "right" | "top-left" | "top-right" | "bottom-left" | "bottom-right"`
+
+| 
+    
+    
+    "bottom-right"  
+  
+#`variant?`
+
+| 
+
+`"handle" | "line"`
+
+| 
+    
+    
+    "handle"  
+  
+#`keepAspectRatio?`
+
+| 
+
+`boolean`
+
+| 
+    
+    
+    false  
+  
+#`minWidth?`
+
+| 
+
+`number`
+
+| 
+    
+    
+    10  
+  
+#`maxWidth?`
+
+| 
+
+`number`
+
+| 
+    
+    
+    Number.MAX_SAFE_INTEGER  
+  
+#`minHeight?`
+
+| 
+
+`number`
+
+| 
+    
+    
+    10  
+  
+#`maxHeight?`
+
+| 
+
+`number`
+
+| 
+    
+    
+    Number.MAX_SAFE_INTEGER  
+  
+#`color?`
+
+| 
+
+`string`
+
+|   
+  
+
+#`style?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`
+
+|   
+  
+
+#`className?`
+
+| 
+
+`string`
+
+|   
+  
+
+#`children?`
+
+| 
+
+`React.[ReactNode](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/d7e13a7c7789d54cf8d601352517189e82baf502/types/react/index.d.ts#L264)`
+
+|   
+  
+
+#`shouldResize?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params) & { direction: number[] }) => boolean`
+
+|   
+  
+
+#`onResizeStart?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params)) => void`
+
+|   
+  
+
+#`onResize?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params) & { direction: number[]; }) => void`
+
+|   
+  
+
+#`onResizeEnd?`
+
+| 
+
+`(event: D3.[DragEvent](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/0cb3553dbd4f91bf6c20e1f4e8bc56197b1e61f8/types/d3-drag/index.d.ts#L281C1-L281C1), params: [ResizeParams](/api-reference/types/resize-params)) => void`
+
+| 
+

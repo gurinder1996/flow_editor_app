@@ -1,0 +1,194 @@
+# EdgeProps
+
+Source URL: https://reactflow.dev/api-reference/types/edge-props
+================================================================================
+
+# EdgeProps
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/types/edges.ts/#L100)
+
+When you implement a custom edge it is wrapped in a component that enables some basic functionality. Your custom edge component receives the following props:
+    
+    
+    export type EdgeProps<EdgeType extends Edge = Edge> = {
+      id: string;
+      animated: boolean;
+      data: EdgeType['data'];
+      style: React.CSSProperties;
+      selected: boolean;
+      source: string;
+      target: string;
+      sourceHandleId?: string | null;
+      targetHandleId?: string | null;
+      interactionWidth: number;
+      sourceX: number;
+      sourceY: number;
+      targetX: number;
+      targetY: number;
+      sourcePosition: Position;
+      targetPosition: Position;
+      label?: string | React.ReactNode;
+      labelStyle?: React.CSSProperties;
+      labelShowBg?: boolean;
+      labelBgStyle?: CSSProperties;
+      labelBgPadding?: [number, number];
+      labelBgBorderRadius?: number;
+      markerStart?: string;
+      markerEnd?: string;
+      pathOptions?: any;
+    };
+
+## Fields
+
+Name| Type  
+---|---  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`animated?`
+
+| 
+
+`boolean`  
+  
+#`data`
+
+| 
+
+`T`  
+  
+#`style`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`selected`
+
+| 
+
+`boolean`  
+  
+#`source`
+
+| 
+
+`string`  
+  
+#`target`
+
+| 
+
+`string`  
+  
+#`sourceHandleId?`
+
+| 
+
+`string | null`  
+  
+#`targetHandleId?`
+
+| 
+
+`string | null`  
+  
+#`interactionWidth`
+
+| 
+
+`number`  
+  
+#`sourceX`
+
+| 
+
+`number`  
+  
+#`sourceY`
+
+| 
+
+`number`  
+  
+#`targetX`
+
+| 
+
+`number`  
+  
+#`targetY`
+
+| 
+
+`number`  
+  
+#`sourcePosition`
+
+| 
+
+`[Position](/api-reference/types/position)`  
+  
+#`targetPosition`
+
+| 
+
+`[Position](/api-reference/types/position)`  
+  
+#`label?`
+
+| 
+
+`string | React.[ReactNode](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/d7e13a7c7789d54cf8d601352517189e82baf502/types/react/index.d.ts#L264)`  
+  
+#`labelStyle?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`labelShowBg?`
+
+| 
+
+`boolean`  
+  
+#`labelBgStyle?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`labelBgPadding?`
+
+| 
+
+`[number, number]`  
+  
+#`labelBgBorderRadius?`
+
+| 
+
+`number`  
+  
+#`markerStart?`
+
+| 
+
+`string`  
+  
+#`markerEnd?`
+
+| 
+
+`string`  
+  
+#`pathOptions?`
+
+| 
+
+`any`

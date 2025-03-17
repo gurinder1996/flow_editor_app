@@ -1,0 +1,41 @@
+# Rotatable Node
+
+Source URL: https://reactflow.dev/examples/nodes/rotatable-node
+================================================================================
+
+# Rotatable Node
+
+This example shows how to implement a [custom node](/learn/customization/custom-nodes) that can be rotated using CSS transforms.
+
+Open in StackblitzOpen in Codesandbox
+
+App.jsxRotatableNode.jsxindex.cssinitialElements.jsxy-theme.css
+    
+    
+    import React from 'react';
+    import { ReactFlow, Background } from '@xyflow/react';
+    import '@xyflow/react/dist/style.css';
+     
+     
+    import RotatableNode from './RotatableNode';
+    import { nodes, edges } from './initialElements';
+     
+    const nodeTypes = {
+      rotatableNode: RotatableNode,
+    };
+     
+    function Flow() {
+      return (
+        <ReactFlow
+          nodeTypes={nodeTypes}
+          defaultNodes={nodes}
+          defaultEdges={edges}
+          fitView
+          style={{ backgroundColor: "#F7F9FB" }}
+        >
+          <Background />
+        </ReactFlow>
+      );
+    }
+     
+    export default Flow;

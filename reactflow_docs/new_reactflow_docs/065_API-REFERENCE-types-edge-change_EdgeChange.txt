@@ -1,0 +1,93 @@
+# EdgeChange
+
+Source URL: https://reactflow.dev/api-reference/types/edge-change
+================================================================================
+
+# EdgeChange
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/system/src/types/changes.ts/#L68-L72)
+
+The [`onEdgesChange`](/api-reference/react-flow#on-edges-change) callback takes an array of `EdgeChange` objects that you should use to update your flow’s state. The `EdgeChange` type is a union of four different object types that represent that various ways an edge can change in a flow.
+    
+    
+    export type EdgeChange =
+      | EdgeAddChange
+      | EdgeRemoveChange
+      | EdgeReplaceChange
+      | EdgeSelectionChange;
+
+## Variants
+
+### EdgeAddChange
+
+Name| Type  
+---|---  
+  
+#`type`
+
+| 
+
+`"add"`  
+  
+#`item`
+
+| 
+
+`[Edge](/api-reference/types/edge)<T>`  
+  
+### EdgeRemoveChange
+
+Name| Type  
+---|---  
+  
+#`type`
+
+| 
+
+`"remove"`  
+  
+#`id`
+
+| 
+
+`string`  
+  
+### EdgeReplaceChange
+
+Name| Type  
+---|---  
+  
+#`type`
+
+| 
+
+`"reset"`  
+  
+#`item`
+
+| 
+
+`[Edge](/api-reference/types/edge)<T>`  
+  
+### EdgeSelectionChange
+
+Name| Type  
+---|---  
+  
+#`type`
+
+| 
+
+`"select"`  
+  
+#`id`
+
+| 
+
+`string`  
+  
+#`selected`
+
+| 
+
+`boolean`

@@ -1,0 +1,295 @@
+# useReactFlow()
+
+Source URL: https://reactflow.dev/api-reference/hooks/use-react-flow
+================================================================================
+
+# useReactFlow()
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/hooks/useReactFlow.ts)
+
+This hook returns a [`ReactFlowInstance`](/api-reference/types/react-flow-instance) that can be used to update nodes and edges, manipulate the viewport, or query the current state of the flow.
+    
+    
+    import { useCallback, useState } from 'react';
+    import { useReactFlow } from '@xyflow/react';
+     
+    export function NodeCounter() {
+      const reactFlow = useReactFlow();
+      const [count, setCount] = useState(0);
+      const countNodes = useCallback(() => {
+        setCount(reactFlow.getNodes().length);
+        // you need to pass it as a dependency if you are using it with useEffect or useCallback
+        // because at the first render, it's not initialized yet and some functions might not work.
+      }, [reactFlow]);
+     
+      return (
+        <div>
+          <button onClick={countNodes}>Update count</button>
+          <p>There are {count} nodes in the flow.</p>
+        </div>
+      );
+    }
+
+## Signature
+
+### Nodes and edges
+
+Name| Type  
+---|---  
+  
+#`getNode`
+
+| 
+
+`(id: string) => [Node](/api-reference/types/node)<T> | undefined`  
+  
+#`getInternalNode`
+
+| 
+
+`(id: string) => [InternalNode](/api-reference/types/internal-node)<T> | undefined`  
+  
+#`getNodes`
+
+| 
+
+`() => [Node](/api-reference/types/node)<T>[]`  
+  
+#`addNodes`
+
+| 
+
+`(payload: [Node](/api-reference/types/node)<T>[] | [Node](/api-reference/types/node)<T>) => void`
+
+Add one or many nodes to your existing nodes array. Calling this function will trigger the onNodesChange handler in a controlled flow.  
+  
+#`setNodes`
+
+| 
+
+`(payload: [Node](/api-reference/types/node)<T>[] | ((nodes: [Node](/api-reference/types/node)<T>[]) => [Node](/api-reference/types/node)<T>[])) => void`
+
+Set your nodes array to something else by either overwriting it with a new array or by passing in a function to update the existing array. If using a function, it is important to make sure a new array is returned instead of mutating the existing array. Calling this function will trigger the onNodesChange handler in a controlled flow.  
+  
+#`getEdge`
+
+| 
+
+`(id: string) => [Edge](/api-reference/types/edge)<U> | undefined`  
+  
+#`getEdges`
+
+| 
+
+`() => [Edge](/api-reference/types/edge)<U>[]`  
+  
+#`addEdges`
+
+| 
+
+`(payload: [Edge](/api-reference/types/edge)<U>[] | [Edge](/api-reference/types/edge)<U>) => void`
+
+Add one or many edges to your existing edges array. Calling this function will trigger the onEdgesChange handler in a controlled flow.  
+  
+#`setEdges`
+
+| 
+
+`(payload: [Edge](/api-reference/types/edge)<U>[] | ((edges: [Edge](/api-reference/types/edge)<U>[]) => [Edge](/api-reference/types/edge)<U>[])) => void`
+
+Set your edges array to something else by either overwriting it with a new array or by passing in a function to update the existing array. If using a function, it is important to make sure a new array is returned instead of mutating the existing array. Calling this function will trigger the onEdgesChange handler in a controlled flow.  
+  
+#`toObject`
+
+| 
+
+`() => [ReactFlowJsonObject](/api-reference/types/react-flow-json-object)<T, U>`
+
+This function returns a JSON representation of your current React Flow graph.  
+  
+#`deleteElements`
+
+| 
+
+`[DeleteElements](/api-reference/types/delete-elements)`  
+  
+#`updateNode`
+
+| 
+
+`(id: string, nodeUpdate: [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<NodeType> | ((node: NodeType) => [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<NodeType>), options?: { replace: boolean }) => void`  
+  
+#`updateNodeData`
+
+| 
+
+`(id: string, dataUpdate: [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<NodeType['data']> | ((edge: NodeType) => [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<NodeType['data']>), options?: { replace: boolean }) => void`  
+  
+#`updateEdge`
+
+| 
+
+`(id: string, edgeUpdate: [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<EdgeType> | ((node: EdgeType) => [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<EdgeType>), options?: { replace: boolean }) => void`  
+  
+#`updateEdgeData`
+
+| 
+
+`(id: string, dataUpdate: [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<EdgeType['data']> | ((edge: EdgeType) => [Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<EdgeType['data']>), options?: { replace: boolean }) => void`  
+  
+#`getHandleConnections`
+
+| 
+
+`({ type, nodeId, id }: { type: HandleType, nodeId: string, id?: string | null }) => [HandleConnection](/api-reference/types/handle-connection)[]`
+
+Get all the connections of a handle belonging to a specific node. The type parameter be either 'source' or 'target'.  
+  
+#`getNodeConnections`
+
+| 
+
+`({ nodeId, type, handleId }: { nodeId: string, type?: HandleType, handleId?: string | null }) => [NodeConnection](/api-reference/types/node-connection)[]`
+
+Get all the connections to a specific node. Can be filtered by handle type or id.  
+  
+#`getNodesBounds`
+
+| 
+
+`(nodes: (NodeType | [InternalNode](/api-reference/types/internal-node) | string)[]) => Rect`
+
+Returns the bounds of the given nodes or node ids.  
+  
+#`getNodeConnections`
+
+| 
+
+`({type?: HandleType, nodeId: string, handleId?: string | null }) => [NodeConnection](/api-reference/types/node-connection)[]`
+
+Get all the connections to a specific node. Can be filtered by handle type or id.  
+  
+### Intersections
+
+Name| Type  
+---|---  
+  
+#`getIntersectingNodes`
+
+| 
+
+`(node: ([Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<[Node](/api-reference/types/node)<T>> & { id: [Node](/api-reference/types/node)["id"] }) | Rect, partially?: boolean, nodes?: [Node](/api-reference/types/node)<T>[]) => [Node](/api-reference/types/node)<T>[]`
+
+Find all the nodes currently intersecting with a given node or rectangle. The partially parameter can be set to true to include nodes that are only partially intersecting.  
+  
+#`isNodeIntersecting`
+
+| 
+
+`(node: ([Partial](https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype)<[Node](/api-reference/types/node)<T>> & { id: [Node](/api-reference/types/node)["id"] }) | Rect, area: Rect, partially?: boolean) => boolean`
+
+Determine if a given node or rectangle is intersecting with another rectangle. The partially parameter can be set to true return true even if the node is only partially intersecting.  
+  
+### Viewport fields
+
+Name| Type  
+---|---  
+  
+#`viewportInitialized`
+
+| 
+
+`boolean`
+
+React Flow needs to mount the viewport to the DOM and initialize its zoom and pan behaviour. This property tells you when   
+  
+#`zoomIn`
+
+| 
+
+`(options?: { duration: number; }) => void`  
+  
+#`zoomOut`
+
+| 
+
+`(options?: { duration: number; }) => void`  
+  
+#`zoomTo`
+
+| 
+
+`(zoomLevel: number, options?: { duration: number; }) => void`
+
+Zoom the viewport to a given zoom level. Passing in a duration will animate the viewport to the new zoom level.   
+  
+#`getZoom`
+
+| 
+
+`() => number`
+
+Get the current zoom level of the viewport.  
+  
+#`setViewport`
+
+| 
+
+`(viewport: [Viewport](/api-reference/types/viewport), options?: { duration: number; }) => void`  
+  
+#`getViewport`
+
+| 
+
+`() => [Viewport](/api-reference/types/viewport)`  
+  
+#`fitView`
+
+| 
+
+`(fitViewOptions?: [FitViewOptions](/api-reference/types/fit-view-options)) => boolean`  
+  
+#`setCenter`
+
+| 
+
+`(x: number, y: number, options?: { duration: number, zoom: number; }) => void`
+
+Center the viewport on a given position. Passing in a duration will animate the viewport to the new position.  
+  
+#`fitBounds`
+
+| 
+
+`(bounds: Rect, options?: { duration: number, padding: number; }) => void`
+
+A low-level utility function to fit the viewport to a given rectangle. By pasing in a duration, the viewport will animate from its current position to the new position. The padding option can be used to add space around the bounds.  
+  
+#`screenToFlowPosition`
+
+| 
+
+`(position: { x: number; y: number; }) => { x: number; y: number; }`
+
+With this function you can translate a screen pixel position to a flow position. It is useful for implemting drag and drop from a sidebar for example.  
+  
+#`flowToScreenPosition`
+
+| 
+
+`(position: { x: number; y: number; }) => { x: number; y: number; }`
+
+Translate a position inside the flow's canvas to a screen pixel position.  
+  
+## Typescript
+
+This hook accepts a generic type argument of custom node & edge types. See this [section in our Typescript guide](/learn/advanced-use/typescript#nodetype-edgetype-unions) for more information.
+    
+    
+    const reactFlow = useReactFlow<CustomNodeType, CustomEdgeType>();
+
+## Notes
+
+  * This hook can only be used in a component that is a child of a [`<ReactFlowProvider />`](/api-reference/react-flow-provider) or a [`<ReactFlow />`](/api-reference/react-flow) component.
+  * Unlike [`useNodes`](/api-reference/hooks/use-nodes) or [`useEdges`](/api-reference/hooks/use-edges), this hook won’t cause your component to re-render when state changes. Instead, you can query the state when you need it by using methods on the [`ReactFlowInstance`](/api-reference/types/react-flow-instance) this hook returns.
+

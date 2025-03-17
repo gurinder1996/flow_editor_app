@@ -1,0 +1,14 @@
+# XYPosition
+
+Source URL: https://reactflow.dev/api-reference/types/xy-position
+================================================================================
+
+# XYPosition
+
+All positions are stored in an object with x and y coordinates.
+    
+    
+    export type XYPosition = {
+      x: number;
+      y: number;
+    };

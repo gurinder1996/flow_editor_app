@@ -1,0 +1,109 @@
+# Button Handle
+
+Source URL: https://reactflow.dev/components/handles/button-handle
+================================================================================
+
+# Button Handle
+
+A handle component with a button attached.
+
+Dependencies:
+
+[@xyflow/react](https://www.npmjs.com/package/@xyflow/react)[BaseHandle](/components/handles/base-handle)
+
+## Installation
+
+CLIManual
+
+Make sure to follow the [prerequisites](/components#prerequisites) before installing the component.
+
+npmpnpmyarnbun
+    
+    
+    npx shadcn@latest add https://ui.reactflow.dev/button-handle
+    
+    
+    pnpm dlx shadcn@latest add https://ui.reactflow.dev/button-handle
+    
+    
+    yarn dlx shadcn@latest add https://ui.reactflow.dev/button-handle
+    
+    
+    bun x shadcn@latest add https://ui.reactflow.dev/button-handle
+
+## Usage
+
+## 1\. Copy the component into your app
+    
+    
+    import { Plus } from "lucide-react";
+    import { ConnectionState, Position, useConnection } from "@xyflow/react";
+     
+    import { ButtonHandle } from "@/components/button-handle";
+    import { BaseNode } from "@/components/base-node";
+     
+    import { Button } from "@/components/ui/button";
+     
+    const onClick = () => {
+      window.alert(`Handle button has been clicked!`);
+    };
+     
+    const selector = (connection: ConnectionState) => {
+      return connection.inProgress;
+    };
+     
+    const ButtonHandleDemo = () => {
+      const connectionInProgress = useConnection(selector);
+     
+      return (
+        <BaseNode>
+          Node with a handle button
+          <ButtonHandle
+            type="target"
+            position={Position.Bottom}
+            showButton={!connectionInProgress}
+          >
+            <Button
+              onClick={onClick}
+              size="sm"
+              variant="secondary"
+              className="rounded-full"
+            >
+              <Plus size={10} />
+            </Button>
+          </ButtonHandle>
+        </BaseNode>
+      );
+    };
+     
+    export default ButtonHandleDemo;
+
+## 2\. Connect the component with your React Flow application.
+    
+    
+    import { Background, ReactFlow } from "@xyflow/react";
+     
+    import SourceHandleDemo from "./component-example";
+     
+    const defaultNodes = [
+      {
+        id: "1",
+        position: { x: 0, y: 0 },
+        data: { label: "Node" },
+        type: "sourceHandleDemo",
+      },
+    ];
+     
+    const nodeTypes = {
+      sourceHandleDemo: SourceHandleDemo,
+    };
+     
+    export default function App() {
+      return (
+        <div className="h-full w-full">
+          <ReactFlow defaultNodes={defaultNodes} nodeTypes={nodeTypes} fitView>
+            <Background />
+          </ReactFlow>
+        </div>
+      );
+    }

@@ -1,0 +1,102 @@
+# Utils
+
+Source URL: https://reactflow.dev/api-reference/utils
+================================================================================
+
+# Utils
+
+## [addEdge()](/api-reference/utils/add-edge)
+
+This util is a convenience function to add a new Edge to an array of edges. It also performs some validation to make sure you don't add an invalid edge or duplicate an existing one.
+
+[Read more ](/api-reference/utils/add-edge)
+
+## [applyEdgeChanges()](/api-reference/utils/apply-edge-changes)
+
+Various events on the ReactFlow component can produce an EdgeChange that describes how to update the edges of your flow in some way. If you don't need any custom behaviour, this util can be used to take an array of these changes and apply them to your edges.
+
+[Read more ](/api-reference/utils/apply-edge-changes)
+
+## [applyNodeChanges()](/api-reference/utils/apply-node-changes)
+
+Various events on the ReactFlow component can produce a NodeChange that describes how to update the nodes of your flow in some way. If you don't need any custom behaviour, this util can be used to take an array of these changes and apply them to your nodes.
+
+[Read more ](/api-reference/utils/apply-node-changes)
+
+## [getBezierPath()](/api-reference/utils/get-bezier-path)
+
+The getBezierPath util returns everything you need to render a bezier edge between two nodes.
+
+[Read more ](/api-reference/utils/get-bezier-path)
+
+## [getConnectedEdges()](/api-reference/utils/get-connected-edges)
+
+Given an array of nodes that may be connected to one another and an array of all your edges, this util gives you an array of edges that connect any of the given nodes together.
+
+[Read more ](/api-reference/utils/get-connected-edges)
+
+## [getIncomers()](/api-reference/utils/get-incomers)
+
+This util is used to tell you what nodes, if any, are connected to the given node as the source of an edge.
+
+[Read more ](/api-reference/utils/get-incomers)
+
+## [getNodesBounds()](/api-reference/utils/get-nodes-bounds)
+
+Returns the bounding box that contains all the given nodes in an array. This can be useful when combined with getTransformForBounds to calculate the correct transform to fit the given nodes in a viewport.
+
+[Read more ](/api-reference/utils/get-nodes-bounds)
+
+## [getOutgoers()](/api-reference/utils/get-outgoers)
+
+This util is used to tell you what nodes, if any, are connected to the given node as the target of an edge.
+
+[Read more ](/api-reference/utils/get-outgoers)
+
+## [getSimpleBezierPath()](/api-reference/utils/get-simple-bezier-path)
+
+The getSimpleBezierPath util returns everything you need to render a simple bezier edge between two nodes.
+
+[Read more ](/api-reference/utils/get-simple-bezier-path)
+
+## [getSmoothStepPath()](/api-reference/utils/get-smooth-step-path)
+
+The getSmoothStepPath util returns everything you need to render a stepped path between two nodes. The borderRadius property can be used to choose how rounded the corners of those steps are.
+
+[Read more ](/api-reference/utils/get-smooth-step-path)
+
+## [getStraightPath()](/api-reference/utils/get-straight-path)
+
+Calculates the straight line path between two points.
+
+[Read more ](/api-reference/utils/get-straight-path)
+
+## [getTransformForBounds()](/api-reference/utils/get-transform-for-bounds)
+
+This util tells you what to set the viewport to in order to fit the given bounds. You might use this to pre-calculate the viewport for a given set of nodes on the server or calculate the viewport for the given bounds _without_ changing the viewport directly.
+
+[Read more ](/api-reference/utils/get-transform-for-bounds)
+
+## [getViewportForBounds()](/api-reference/utils/get-viewport-for-bounds)
+
+This util returns the viewport for the given bounds. You might use this to pre-calculate the viewport for a given set of nodes on the server or calculate the viewport for the given bounds _without_ changing the viewport directly.
+
+[Read more ](/api-reference/utils/get-viewport-for-bounds)
+
+## [isEdge()](/api-reference/utils/is-edge)
+
+Test whether an object is useable as an Edge. In TypeScript this is a type guard that will narrow the type of whatever you pass in to Edge if it returns true.
+
+[Read more ](/api-reference/utils/is-edge)
+
+## [isNode()](/api-reference/utils/is-node)
+
+Test whether an object is useable as a Node. In TypeScript this is a type guard that will narrow the type of whatever you pass in to Node if it returns true.
+
+[Read more ](/api-reference/utils/is-node)
+
+## [reconnectEdge()](/api-reference/utils/reconnect-edge)
+
+A handy utility to reconnect an existing Edge with new properties. This searches your edge array for an edge with a matching id and updates its properties with the connection you provide.
+
+[Read more ](/api-reference/utils/reconnect-edge)

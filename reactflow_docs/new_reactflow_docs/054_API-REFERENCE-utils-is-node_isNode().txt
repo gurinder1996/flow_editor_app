@@ -1,0 +1,59 @@
+# isNode()
+
+Source URL: https://reactflow.dev/api-reference/utils/is-node
+================================================================================
+
+# isNode()
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/system/src/utils/graph.ts/#L49)
+
+Test whether an object is useable as a [`Node`](/api-reference/types/node). In TypeScript this is a type guard that will narrow the type of whatever you pass in to [`Node`](/api-reference/types/node) if it returns `true`.
+    
+    
+    import { isNode } from '@xyflow/react';
+     
+    const node = {
+      id: 'node-a',
+      data: {
+        label: 'node',
+      },
+      position: {
+        x: 0,
+        y: 0,
+      },
+    };
+     
+    if (isNode(node)) {
+      // ..
+    }
+
+## Signature
+
+Name| Type  
+---|---  
+  
+#Params
+
+| 
+
+``  
+  
+#`item`
+
+| 
+
+`any`  
+  
+#Returns
+
+| 
+
+``  
+  
+#
+
+| 
+
+`boolean`
+
+Tests if whatever you passed in can be used as an node. If you're using TypeScript, this function actions as a type guard and will narrow the type of whatever you pass in to an Node if it returns true.

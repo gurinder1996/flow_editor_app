@@ -1,0 +1,47 @@
+# <Panel />
+
+Source URL: https://reactflow.dev/api-reference/components/panel
+================================================================================
+
+# <Panel />
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/components/Panel/index.tsx)
+
+The `<Panel />` component helps you position content above the viewport. It is used internally by the [`<MiniMap />`](/api-reference/components/minimap) and [`<Controls />`](/api-reference/components/controls) components.
+    
+    
+    import { ReactFlow, Background, Panel } from '@xyflow/react';
+     
+    export default function Flow() {
+      return (
+        <ReactFlow nodes={[...]} fitView>
+          <Panel position="top-left">top-left</Panel>
+          <Panel position="top-center">top-center</Panel>
+          <Panel position="top-right">top-right</Panel>
+          <Panel position="bottom-left">bottom-left</Panel>
+          <Panel position="bottom-center">bottom-center</Panel>
+          <Panel position="bottom-right">bottom-right</Panel>
+        </ReactFlow>
+      );
+    }
+
+## Props
+
+For TypeScript users, the props type for the `<Panel />` component is exported as `PanelProps`.
+
+Name| Type  
+---|---  
+  
+#`position`
+
+| 
+
+`[PanelPosition](/api-reference/types/panel-position)`  
+  
+#`children`
+
+| 
+
+`React.[ReactNode](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/d7e13a7c7789d54cf8d601352517189e82baf502/types/react/index.d.ts#L264)`  
+  
+Additionally, the `<Panel />` component accepts all props of the HTML `<div />` element.

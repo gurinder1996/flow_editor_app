@@ -1,0 +1,83 @@
+# useNodeConnections()
+
+Source URL: https://reactflow.dev/api-reference/hooks/use-node-connections
+================================================================================
+
+# useNodeConnections()
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/hooks/useNodeConnections.ts)
+
+This hook returns an array of connections on a specific node, handle type (‘source’, ‘target’) or handle ID.
+    
+    
+    import { useNodeConnections } from '@xyflow/react';
+     
+    export default function () {
+      const connections = useNodeConnections({
+        handleType: 'target',
+        handleId: 'my-handle',
+      });
+     
+      return (
+        <div>There are currently {connections.length} incoming connections!</div>
+      );
+    }
+
+## Signature
+
+Name| Type  
+---|---  
+  
+#Params
+
+| 
+
+``  
+  
+#`id?`
+
+| 
+
+`string`
+
+ID of the node, filled in automatically if used inside custom node  
+  
+#`handleType?`
+
+| 
+
+`"source" | "target"`
+
+What type of handle connections do you want to observer?  
+  
+#`handleId?`
+
+| 
+
+`string`
+
+ID of the handle  
+  
+#`onConnect?`
+
+| 
+
+`(connections: [Connection](/api-reference/types/connection)[]) => void`  
+  
+#`onDisconnect?`
+
+| 
+
+`(connections: [Connection](/api-reference/types/connection)[]) => void`  
+  
+#Returns
+
+| 
+
+``  
+  
+#
+
+| 
+
+`[NodeConnection](/api-reference/types/node-connection)[]`

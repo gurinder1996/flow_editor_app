@@ -1,0 +1,32 @@
+# Learn more with tutorials
+
+Source URL: https://reactflow.dev/learn/tutorials
+================================================================================
+
+### Tutorials
+
+# Learn more with tutorials
+
+Step-by-step instructions on how to build React Flow apps and integrating with other libraries. Follow along to learn, or use them as a starting template for your own projects.
+
+[![Create a slide show presentation with React Flow screenshot](/_next/image?url=%2Fimg%2Ftutorials%2Fpresentation%2Fslideshow-thumb.png&w=3840&q=75)Create a slide show presentation with React Flow![](https://github.com/hayleigh-dot-dev.png)Hayleigh ThompsonSoftware Engineer
+
+We recently published the results of our 2023 end of year survey using React Flow. This tutorial is an opportunity to share what we learned and show you how to build something similar!
+
+Read more ](/learn/tutorials/slide-shows-with-react-flow)[![Integrating React Flow and the Web Audio API screenshot](/_next/image?url=%2Fimg%2Ftutorials%2Fwebaudio%2Fweb-audio-blog-thumb.png&w=3840&q=75)Integrating React Flow and the Web Audio API![](https://github.com/hayleigh-dot-dev.png)Hayleigh ThompsonSoftware Engineer
+
+Today we'll be looking at how to create an interactive audio playground using React Flow and the Web Audio API. We'll start from scratch, first learning about the Web Audio API before looking at how to handle many common scenarios in React Flow: state management, implementing custom nodes, and adding interactivity.
+
+Read more ](/learn/tutorials/react-flow-and-the-web-audio-api)[![Build a Mind Map App with React Flow screenshot](/_next/image?url=%2Fimg%2Ftutorials%2Fmindmap%2Fmindmap.png&w=3840&q=75)Build a Mind Map App with React Flow![](https://github.com/moklick.png)Moritz KlackCo-Founder
+
+In this tutorial, you will learn to create a simple mind map tool with React Flow that can be used for brainstorming, organizing an idea, or mapping your thoughts in a visual way. To build this app, we'll be using state management, custom nodes and edges, and more.
+
+Read more ](/learn/tutorials/mind-map-app-with-react-flow)[Getting started with React Flow Components![](https://github.com/hayleigh-dot-dev.png)Hayleigh ThompsonSoftware Engineer
+
+words
+
+Read more ](/learn/tutorials/getting-started-with-react-flow-components)
+
+### Get Pro examples, prioritized bug reports, 1:1 support from the maintainers, and more with React Flow Pro
+
+[React Flow Pro](/pro)

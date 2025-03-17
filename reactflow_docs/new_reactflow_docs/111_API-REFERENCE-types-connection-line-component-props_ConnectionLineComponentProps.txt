@@ -1,0 +1,102 @@
+# ConnectionLineComponentProps
+
+Source URL: https://reactflow.dev/api-reference/types/connection-line-component-props
+================================================================================
+
+# ConnectionLineComponentProps
+
+[Source on GitHub ](https://github.com/xyflow/xyflow/blob/main/packages/react/src/types/edges.ts/#L193)
+
+If you want to render a custom component for connection lines, you can set the `connectionLineComponent` prop on the [`<ReactFlow />`](/api-reference/react-flow#connection-connectionLineComponent) component. The `ConnectionLineComponentProps` are passed to your custom component.
+    
+    
+    export type ConnectionLineComponentProps = {
+      connectionLineStyle?: React.CSSProperties;
+      connectionLineType: ConnectionLineType;
+      fromNode?: Node;
+      fromHandle?: Handle;
+      fromX: number;
+      fromY: number;
+      toX: number;
+      toY: number;
+      fromPosition: Position;
+      toPosition: Position;
+      connectionStatus: 'valid' | 'invalid' | null;
+    };
+
+## Props
+
+Name| Type  
+---|---  
+  
+#`connectionLineStyle?`
+
+| 
+
+`React.[CSSProperties](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/61c7bb49838a155b2b0476bb97d5e707ca80a23b/types/react/v17/index.d.ts#L1545)`  
+  
+#`connectionLineType`
+
+| 
+
+`[ConnectionLineType](/api-reference/types/connection-line-type)`  
+  
+#`fromNode?`
+
+| 
+
+`[Node](/api-reference/types/node)`
+
+The node the connection line originates from.  
+  
+#`fromHandle?`
+
+| 
+
+`[Handle](/api-reference/types/handle)`
+
+The handle on the fromNode that the connection line originates from.  
+  
+#`fromX`
+
+| 
+
+`number`  
+  
+#`fromY`
+
+| 
+
+`number`  
+  
+#`toX`
+
+| 
+
+`number`  
+  
+#`toY`
+
+| 
+
+`number`  
+  
+#`fromPosition`
+
+| 
+
+`[Position](/api-reference/types/position)`  
+  
+#`toPosition`
+
+| 
+
+`[Position](/api-reference/types/position)`  
+  
+#`connectionStatus`
+
+| 
+
+`"valid" | "invalid" | null`
+
+If there is an isValidConnection callback, this prop will be set to "valid" or "invalid" based on the return value of that callback. Otherwise, it will be null.
